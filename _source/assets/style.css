@@ -21,7 +21,7 @@ img{max-width:100%; display:block}
 .logo{display:flex; flex-direction:column; line-height:1.05; padding:6px 8px; border:1px solid transparent; border-radius:3px; color:#fff}
 .logo:hover{border-color:#fff; text-decoration:none}
 .logo-mark{font-size:22px; font-weight:800; color:var(--orange); letter-spacing:.5px}
-.logo-sub{font-size:10px; letter-spacing:2.5px; color:#fff}
+.logo-sub{font-size:10px; letter-spacing:1.5px; color:#fff; max-width:180px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .deliver{display:flex; flex-direction:column; padding:6px 8px; border:1px solid transparent; border-radius:3px; white-space:nowrap}
 .deliver:hover{border-color:#fff}
 .d-small{font-size:11px; color:#ccc}
@@ -98,10 +98,12 @@ img{max-width:100%; display:block}
 .stars{display:inline-flex; align-items:center; gap:4px; font-size:12px}
 .stars .st{color:#d5d9d9; letter-spacing:1px; font-size:13px}
 .stars .cnt{color:var(--link)}
-.price-row{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; margin:6px 0 2px}
+.price-row{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; margin:6px 0 0; min-height:24px}
+.old{font-size:12px; color:var(--ink2); margin-bottom:6px}
+.old s{color:var(--ink2)}
 .price{font-size:21px; font-weight:700; color:var(--ink)}
 .price .cur{font-size:12px; font-weight:600; vertical-align:super}
-.old{font-size:12px; color:var(--ink2); text-decoration:line-through}
+.old{font-size:12px; color:var(--ink2); white-space:nowrap}
 .save{background:var(--deal); color:#fff; font-size:11px; font-weight:700; border-radius:3px; padding:1px 6px}
 .ship{font-size:12px; color:var(--ink2); margin-bottom:10px}
 .btn-add{margin-top:auto; background:var(--btn); border:1px solid var(--btn-b); border-radius:100px; padding:8px 10px; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; color:#111}

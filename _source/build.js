@@ -154,8 +154,9 @@ function card(p, up = '') {
     ${starsHtml()}
     <div class="price-row">
       <span class="price"><span class="cur">ج.م</span> ${priceText(p.price)}</span>
-      ${d ? `<span class="old">${priceText(p.old)} ج.م</span><span class="save">-${d}%</span>` : ''}
+      ${d ? `<span class="save">-${d}%</span>` : ''}
     </div>
+    ${d ? `<div class="old">بدل <s>${priceText(p.old)} ج.م</s></div>` : ''}
     <div class="ship">توصيل من الشيخ زايد · تأكيد على واتساب</div>
     <button class="btn-add" type="button" data-add="${esc(p.id)}">أضف إلى السلة</button>
   </article>`;

@@ -203,7 +203,8 @@
         '<div class="card-meta">' + esc(CAT[p.c] || '') + (p.s ? ' · ' + esc(p.s) : '') + '</div>' +
         '<span class="stars"><span class="st">★★★★★</span><span class="cnt">0</span></span>' +
         '<div class="price-row"><span class="price"><span class="cur">ج.م</span> ' + p.p.toLocaleString('en-US') + '</span>' +
-        (d ? '<span class="old">' + p.o.toLocaleString('en-US') + ' ج.م</span><span class="save">-' + d + '%</span>' : '') + '</div>' +
+        (d ? '<span class="save">-' + d + '%</span>' : '') + '</div>' +
+        (d ? '<div class="old">بدل <s>' + p.o.toLocaleString('en-US') + ' ج.م</s></div>' : '') +
         '<div class="ship">توصيل من الشيخ زايد · تأكيد على واتساب</div>' +
         '<button class="btn-add" type="button" data-add="' + p.i + '">أضف إلى السلة</button></article>';
     }
